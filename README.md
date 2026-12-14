@@ -48,3 +48,7 @@ Nothing to deploy: this is a skill. If your agent runs on CMO Studio, put the fo
 ## License
 
 MIT, CMO Partners AS.
+
+## Credit
+
+Built by CMO Partners. **Used in:** [CMO Studio](https://studio.cmopartners.co/).
