@@ -1,0 +1,10 @@
+{
+  "slug": "telegram-message-style-skill",
+  "name": "Telegram message style (agent skill)",
+  "category": "telegram",
+  "summary": "An agent skill for writing Telegram messages: HTML formatting, escaping, 4096 limit, text before files, link text.",
+  "usedIn": ["CMO Studio"],
+  "language": "Markdown + Node 22 helper",
+  "needs": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"],
+  "deployable": false
+}
